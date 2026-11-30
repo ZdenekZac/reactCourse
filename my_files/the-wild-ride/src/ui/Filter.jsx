@@ -1,5 +1,5 @@
-import { useSearchParams, useParams } from 'react-router-dom';
-import styled, { css } from 'styled-components';
+import { useSearchParams, useParams } from "react-router-dom";
+import styled, { css } from "styled-components";
 
 const StyledFilter = styled.div`
   border: 1px solid var(--color-grey-100);
@@ -13,13 +13,17 @@ const StyledFilter = styled.div`
 
 const FilterButton = styled.button`
   background-color: var(--color-grey-0);
+  color: var(--color-emerald-600);
+  background-color: var(--color-grey-200);
+  border: 1px solid var(--color-grey-400);
+  padding: 0.6rem;
   border: none;
 
   ${(props) =>
     props.active &&
     css`
-      background-color: var(--color-brand-600);
-      color: var(--color-brand-50);
+      background-color: var(--color-emerald-600);
+      color: var(--color-grey-50);
     `}
 
   border-radius: var(--border-radius-sm);

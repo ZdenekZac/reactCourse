@@ -1,6 +1,6 @@
-import styled from 'styled-components';
-import Button from './Button';
-import Heading from './Heading';
+import styled from "styled-components";
+import Button from "./Button";
+import Heading from "./Heading";
 
 const StyledConfirmDelete = styled.div`
   width: 40rem;
@@ -26,14 +26,10 @@ function ConfirmDelete({ resourceName, onConfirm, disabled, onCloseModal }) {
       <Heading as="h3">Delete {resourceName}</Heading>
       <p>Are you sure?</p>
       <div>
-        <Button
-          variation="secondary"
-          disabled={disabled}
-          onClick={onCloseModal}
-        >
+        <Button $variation="third" disabled={disabled} onClick={onCloseModal}>
           Cancel
         </Button>
-        <Button variation="danger" disabled={disabled} onClick={onConfirm}>
+        <Button $variation="danger" disabled={disabled} onClick={onConfirm}>
           Delete
         </Button>
       </div>
