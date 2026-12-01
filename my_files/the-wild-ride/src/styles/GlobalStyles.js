@@ -1,4 +1,4 @@
-import { createGlobalStyle } from 'styled-components';
+import { createGlobalStyle } from "styled-components";
 
 // BARVY LOGO*  Hlavní barva značky (ta modrá z dodávky) */
 // --color-brand-500: #4fa8c2;
@@ -18,6 +18,7 @@ import { createGlobalStyle } from 'styled-components';
 const GlobalStyles = createGlobalStyle`
 :root {
     --color-red-700: #b91c1c;
+    --color-red-500: #e39696;
   /* SKY */
   --color-sky-200: #bae6fd;
   --color-sky-400: #38bdf8;

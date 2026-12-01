@@ -1,4 +1,4 @@
-import styled, { css } from 'styled-components';
+import styled, { css } from "styled-components";
 
 const sizes = {
   small: css`
@@ -53,11 +53,14 @@ const variations = {
     }
   `,
   danger: css`
-    color: var(--color-red-100);
+    color: var(--color-grey-200);
     background-color: var(--color-red-700);
+    border: 1px solid var(--color-grey-400);
+    padding: 0.6rem;
 
     &:hover {
-      background-color: var(--color-red-800);
+      background-color: var(--color-red-500);
+      color: var(--color-emerald-600);
     }
   `,
 };
