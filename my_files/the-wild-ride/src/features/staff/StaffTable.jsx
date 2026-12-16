@@ -2,6 +2,7 @@ import styled from 'styled-components';
 import Spinner from '../../ui/Spinner';
 import StaffRow from './StaffRow';
 import { useStaff } from './useStaff';
+import Menus from '../../ui/Menus';
 
 const Table = styled.div`
   border: 1px solid var(--color-grey-200);
@@ -32,17 +33,20 @@ function StaffTable() {
   if (isLoading) return <Spinner />;
 
   return (
-    <Table role='table'>
-      <TableHeader role='row'>
-        <div>ID</div>
-        <div>Full name</div>
-        <div>Email</div>
-        <div>Phone</div>
-      </TableHeader>
-      {staff.map((staff) => (
-        <StaffRow staff={staff} key={staff.id} />
-      ))}
-    </Table>
+    <Menus>
+      <Table columns="0.5fr 1fr 1fr 1fr 1.2fr">
+        <Table.Header>
+          <div>ID</div>
+          <div>Full name</div>
+          <div>Email</div>
+          <div>Phone</div>
+        </Table.Header>
+        <Table.Body
+          data={staff}
+          render={(staff) => <StaffRow staff={staff} key={staff.id} />}
+        />
+      </Table>
+    </Menus>
   );
 }
 

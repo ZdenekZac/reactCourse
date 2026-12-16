@@ -52,7 +52,16 @@ function VanRow({ van }) {
   const { isDeleting, deleteVan } = useDeleteVan();
   const { createVan } = useCreateVans();
   console.log(van);
-  const { id: vanId, registrationPlate: plate, name, maxCapacity, regularPrice, discount, image, features } = van;
+  const {
+    id: vanId,
+    registrationPlate: plate,
+    name,
+    maxCapacity,
+    regularPrice,
+    discount,
+    image,
+    features,
+  } = van;
 
   function handleDuplicate() {
     createVan({
@@ -84,21 +93,25 @@ function VanRow({ van }) {
                 Duplicate
               </Menus.Button>
 
-              <Modal.Open opens='edit'>
+              <Modal.Open opens="edit">
                 <Menus.Button icon={<HiPencil />}>Edit</Menus.Button>
               </Modal.Open>
 
-              <Modal.Open opens='delete'>
+              <Modal.Open opens="delete">
                 <Menus.Button icon={<HiTrash />}>Delete</Menus.Button>
               </Modal.Open>
             </Menus.List>
 
-            <Modal.Window name='edit'>
+            <Modal.Window name="edit">
               <CreateVanForm vanToEdit={van} />
             </Modal.Window>
 
-            <Modal.Window name='delete'>
-              <ConfirmDelete resourceName='vans' disabled={isDeleting} onConfirm={() => deleteVan(vanId)} />
+            <Modal.Window name="delete">
+              <ConfirmDelete
+                resourceName={name}
+                disabled={isDeleting}
+                onConfirm={() => deleteVan(vanId)}
+              />
             </Modal.Window>
           </Menus.Menu>
         </Modal>
