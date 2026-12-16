@@ -15,12 +15,12 @@ function VanTableOperations() {
       />
       <SortBy
         options={[
-          { value: "name-asc", label: "Sort by name A-Z" },
-          { value: "name-desc", label: "Sort by name Z-A" },
-          { value: "regularPrice-asc", label: "Sort by price (low first)" },
-          { value: "regularPrice-desc", label: "Sort by price (high first)" },
-          { value: "maxCapacity-asc", label: "Sort by capacity (low first)" },
-          { value: "maxCapacity-desc", label: "Sort by capacity (high first)" },
+          { value: "name-asc", label: "By name A-Z" },
+          { value: "name-desc", label: "By name Z-A" },
+          { value: "regularPrice-asc", label: "By price (low first)" },
+          { value: "regularPrice-desc", label: "By price (high first)" },
+          { value: "maxCapacity-asc", label: "By capacity (low first)" },
+          { value: "maxCapacity-desc", label: "By capacity (high first)" },
         ]}
       />
     </TableOperations>

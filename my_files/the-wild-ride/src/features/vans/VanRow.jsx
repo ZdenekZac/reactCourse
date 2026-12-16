@@ -1,13 +1,13 @@
-import styled from 'styled-components';
+import styled from "styled-components";
 
-import CreateVanForm from './CreateVanForm';
-import { useDeleteVan } from './useDeleteVan';
-import { useCreateVans } from './useCreateVans';
-import { HiPencil, HiSquare2Stack, HiTrash } from 'react-icons/hi2';
-import Modal from '../../ui/Modal';
-import ConfirmDelete from '../../ui/ConfirmDelete';
-import Table from '../../ui/Table';
-import Menus from '../../ui/Menus';
+import CreateVanForm from "./CreateVanForm";
+import { useDeleteVan } from "./useDeleteVan";
+import { useCreateVans } from "./useCreateVans";
+import { HiPencil, HiSquare2Stack, HiTrash } from "react-icons/hi2";
+import Modal from "../../ui/Modal";
+import ConfirmDelete from "../../ui/ConfirmDelete";
+import Table from "../../ui/Table";
+import Menus from "../../ui/Menus";
 
 const Img = styled.img`
   display: block;
@@ -51,7 +51,10 @@ const Discount = styled.div``;
 function VanRow({ van }) {
   const { isDeleting, deleteVan } = useDeleteVan();
   const { createVan } = useCreateVans();
+<<<<<<< HEAD
   console.log(van);
+=======
+>>>>>>> 510e771a (m)
   const {
     id: vanId,
     registrationPlate: plate,
@@ -108,7 +111,11 @@ function VanRow({ van }) {
 
             <Modal.Window name="delete">
               <ConfirmDelete
+<<<<<<< HEAD
                 resourceName={name}
+=======
+                resourceName="vans"
+>>>>>>> 510e771a (m)
                 disabled={isDeleting}
                 onConfirm={() => deleteVan(vanId)}
               />

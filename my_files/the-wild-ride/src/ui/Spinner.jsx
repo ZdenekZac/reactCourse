@@ -1,4 +1,4 @@
-import styled, { keyframes } from 'styled-components';
+import styled, { keyframes } from "styled-components";
 
 const rotate = keyframes`
   to{
@@ -12,11 +12,23 @@ const Spinner = styled.div`
   aspect-ratio: 1;
   border-radius: 50%;
   background:
-    radial-gradient(farthest-side, var(--color-brand-600) 94%, #0000) top/10px
+    radial-gradient(farthest-side, var(--color-amber-600) 94%, #0000) top/10px
       10px no-repeat,
-    conic-gradient(#0000 30%, var(--color-brand-600));
-  -webkit-mask: radial-gradient(farthest-side, #0000 calc(100% - 10px), #000 0);
+    conic-gradient(#0000 30%, var(--color-amber-600));
+  -webkit-mask: radial-gradient(
+    farthest-side,
+    #ea830600 calc(100% - 10px),
+    #413a3a 0
+  );
   animation: ${rotate} 1.5s infinite linear;
 `;
+
+// const StyledSpinner = styled.p`
+//   color: red;
+// `;
+
+// function Spinner() {
+//   return <StyledSpinner>LOADING...</StyledSpinner>;
+// }
 
 export default Spinner;

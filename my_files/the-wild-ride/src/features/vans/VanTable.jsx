@@ -13,6 +13,7 @@ function VanTable() {
 
   const filterValue = searchParams.get("discount") || "all";
 
+  // 1: FILTER
   let filteredVans;
   if (filterValue === "all") filteredVans = vans;
   if (filterValue === "no-discount") {
@@ -21,6 +22,17 @@ function VanTable() {
   if (filterValue === "with-discount") {
     filteredVans = vans.filter((van) => van.discount > 0);
   }
+
+  // 2. SORT BY
+  const sortBy = searchParams.get("sortBy") || "starDate-asc";
+  const [field, direction] = sortBy.split("-");
+  const modifier = direction === "asc" ? 1 : -1;
+  const sortedVans = [...filteredVans].sort((a, b) => {
+    if (typeof a[field] === "string") {
+      return a[field].localeCompare(b[field]) * modifier;
+    }
+    return (a[field] - b[field]) * modifier;
+  });
 
   return (
     <Menus>
@@ -36,7 +48,7 @@ function VanTable() {
           <div></div>
         </Table.Header>
         <Table.Body
-          data={filteredVans}
+          data={sortedVans}
           render={(van) => <VanRow van={van} key={van.id} />}
         />
       </Table>

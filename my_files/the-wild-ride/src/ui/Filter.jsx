@@ -18,9 +18,9 @@ const FilterButton = styled.button`
   border: 1px solid var(--color-grey-400);
   padding: 0.6rem;
   border: none;
-
+  border: 1px solid var(--color-grey-300);
   ${(props) =>
-    props.active &&
+    props.$active &&
     css`
       background-color: var(--color-emerald-600);
       color: var(--color-grey-50);
@@ -53,7 +53,7 @@ function Filter({ filterField, options }) {
         <FilterButton
           key={option.value}
           onClick={() => handleClick(option.value)}
-          active={option.value === currentFilter}
+          $active={option.value === currentFilter}
         >
           {option.label}
         </FilterButton>
