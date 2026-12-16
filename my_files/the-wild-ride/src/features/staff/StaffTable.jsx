@@ -1,10 +1,11 @@
-import styled from 'styled-components';
-import Spinner from '../../ui/Spinner';
-import StaffRow from './StaffRow';
-import { useStaff } from './useStaff';
-import Menus from '../../ui/Menus';
+import styled from "styled-components";
+import Spinner from "../../ui/Spinner";
+import StaffRow from "./StaffRow";
+import { useStaff } from "./useStaff";
+import Menus from "../../ui/Menus";
+import Table from "../../ui/Table";
 
-const Table = styled.div`
+const Table2 = styled.div`
   border: 1px solid var(--color-grey-200);
   width: 100%;
   font-size: 1.4rem;

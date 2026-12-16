@@ -51,10 +51,6 @@ const Discount = styled.div``;
 function VanRow({ van }) {
   const { isDeleting, deleteVan } = useDeleteVan();
   const { createVan } = useCreateVans();
-<<<<<<< HEAD
-  console.log(van);
-=======
->>>>>>> 510e771a (m)
   const {
     id: vanId,
     registrationPlate: plate,
@@ -111,11 +107,7 @@ function VanRow({ van }) {
 
             <Modal.Window name="delete">
               <ConfirmDelete
-<<<<<<< HEAD
-                resourceName={name}
-=======
                 resourceName="vans"
->>>>>>> 510e771a (m)
                 disabled={isDeleting}
                 onConfirm={() => deleteVan(vanId)}
               />
